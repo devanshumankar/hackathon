@@ -72,7 +72,7 @@ function Header({ theme, setTheme }) {
 					</span>
 
 					<h1 className="text-3xl md:text-5xl font-bold mb-6 leading-tight animate-pulse">
-						Experience Fast & Easy Online Ordering with the Auro Glass
+						Experience Fast & Easy Online Ordering with the Aura Glass
 					</h1>
 
 					<button className="px-6 py-3 bg-red-600 hover:bg-red-700 transition rounded-full font-semibold shadow-lg hover:scale-105 cursor-pointer">
