@@ -18,7 +18,7 @@ function Header({ theme, setTheme }) {
 		<>
 			<header className="bg-black/90 dark:bg-gray-900 shadow-md text-white dark:text-white">
 				<div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-4 px-4 py-4">
-					<h1 className="text-xl md:text-2xl font-bold">Auro Glass</h1>
+					<h1 className="text-xl md:text-2xl font-bold">Aura Glass</h1>
 
 					{/* Search */}
 					<div className="w-full md:w-1/3 order-3 md:order-none">
