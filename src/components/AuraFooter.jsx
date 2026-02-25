@@ -107,7 +107,7 @@ const AuraFooter = ({ theme }) => {
 
 			{/* Bottom Bar */}
 			<aside>
-				<p>&copy; {currentYear} Auro Glass Co. All rights reserved.</p>
+				<p>&copy; {currentYear} Aura Glass Co. All rights reserved.</p>
 				<ul>
 					<li>
 						<a href="/privacy">Privacy Policy</a>
