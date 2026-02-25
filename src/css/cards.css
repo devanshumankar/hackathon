@@ -1,0 +1,31 @@
+.cards-container {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 24px;
+	padding: 32px;
+	justify-content: center;
+	background-color: #020617;
+	min-height: 100vh;
+}
+#temp {
+	height: 10px;
+	width: 10px;
+	border-radius: 50%;
+	background-color: green;
+}
+.cards-container:hover #temp {
+	animation-name: span;
+	animation-duration: 5s;
+	animation-timing-function: linear;
+	animation-iteration-count: infinite;
+}
+@keyframes span {
+	from {
+		transform: 0px;
+		opacity: 1;
+	}
+	to {
+		transform: translateY(200px);
+		opacity: 0;
+	}
+}
